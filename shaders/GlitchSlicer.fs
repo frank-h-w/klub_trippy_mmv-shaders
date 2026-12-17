@@ -2,7 +2,7 @@
   "ISFVSN": "2",
   "VSN": "1.0",
   "DESCRIPTION": "Slice-displace + RGB split glitch filter. 'hit' (0-1) is the audio link: at 0 the image is clean, transients smash it.",
-  "CREDIT": "klub_trippy, github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
+  "CREDIT": "frank_hw (klub_trippy stream), github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
   "CATEGORIES": ["Filter", "Glitch", "Audio Reactive"],
   "INPUTS": [
     { "NAME": "inputImage", "TYPE": "image" },

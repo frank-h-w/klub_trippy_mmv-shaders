@@ -1,6 +1,6 @@
 # klub_trippy_mmv-shaders
 
-Custom ISF shaders for [Magic Music Visuals](https://magicmusicvisuals.com), plus performance fixes that swap laggy module chains for single, efficient ISF modules.
+By **frank_hw**, made for the klub_trippy stream. Custom ISF shaders for [Magic Music Visuals](https://magicmusicvisuals.com), plus performance fixes that swap laggy module chains for single, efficient ISF modules.
 
 > ⚠️ **Experimental.** This project is a Claude/Codex collab exploring new ways to use MMV. Everything here is tested on my own streaming rig and may not work well on all machines. Use at your own risk, and expect things to change.
 
@@ -51,4 +51,4 @@ This needs `glslangValidator` (`apt install glslang-tools` / `brew install glsla
 - Always output alpha 1.0 for generators.
 
 ## License
-[CC BY 4.0](LICENSE). Use it, remix it, perform with it, free of charge. Just credit **klub_trippy** with a link back to this repo, and keep the `CREDIT` line in the `.fs` files.
+[CC BY 4.0](LICENSE). Use it, remix it, perform with it, free of charge. Just credit **frank_hw** with a link back to this repo, and keep the `CREDIT` line in the `.fs` files.

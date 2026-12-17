@@ -2,7 +2,7 @@
   "ISFVSN": "2",
   "VSN": "1.0",
   "DESCRIPTION": "Domain-warped nebula. Link 'bass' to a low-band audio feature and 'high' to a treble feature for reactivity.",
-  "CREDIT": "klub_trippy, github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
+  "CREDIT": "frank_hw (klub_trippy stream), github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
   "CATEGORIES": ["Generator", "Audio Reactive"],
   "INPUTS": [
     { "NAME": "speed",   "LABEL": "Speed",        "TYPE": "float", "DEFAULT": 0.15, "MIN": 0.0, "MAX": 2.0 },

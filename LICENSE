@@ -1,4 +1,4 @@
-Copyright (c) 2026 frank-h-w (klub_trippy)
+Copyright (c) 2026 frank_hw
 
 All shaders, tools and docs in this repository are licensed under the
 Creative Commons Attribution 4.0 International License (CC BY 4.0).
@@ -6,7 +6,7 @@ Creative Commons Attribution 4.0 International License (CC BY 4.0).
 You're free to use, share, remix and adapt everything here, for any purpose,
 paid gigs included, as long as you give credit. A line like this is enough:
 
-    Shaders by klub_trippy: https://github.com/frank-h-w/klub_trippy_mmv-shaders
+    Shaders by frank_hw: https://github.com/frank-h-w/klub_trippy_mmv-shaders
 
 Each .fs file also carries this credit in its CREDIT field. Please keep it there.
 

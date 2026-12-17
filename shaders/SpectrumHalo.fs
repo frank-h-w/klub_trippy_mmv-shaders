@@ -2,7 +2,7 @@
   "ISFVSN": "2",
   "VSN": "1.0",
   "DESCRIPTION": "Radial spectrum ring. Feed 'spectrum' from an AudioToImage module (Spectrum mode). Bars read the top row of the image left-to-right as low-to-high frequencies.",
-  "CREDIT": "klub_trippy, github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
+  "CREDIT": "frank_hw (klub_trippy stream), github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
   "CATEGORIES": ["Generator", "Audio Reactive"],
   "INPUTS": [
     { "NAME": "spectrum",  "LABEL": "Spectrum (AudioToImage)", "TYPE": "image" },
