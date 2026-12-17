@@ -2,6 +2,8 @@
 
 Custom ISF shaders for [Magic Music Visuals](https://magicmusicvisuals.com), plus performance fixes that swap laggy module chains for single, efficient ISF modules.
 
+> ⚠️ **Experimental.** This project is a Claude/Codex collab exploring new ways to use MMV. Everything here is tested on my own streaming rig and may not work well on all machines. Use at your own risk, and expect things to change.
+
 ![preview](docs/preview_sheet.png)
 *Left: idle. Right: audio params pushed.*
 
