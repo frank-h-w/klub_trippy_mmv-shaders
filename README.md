@@ -49,3 +49,6 @@ This needs `glslangValidator` (`apt install glslang-tools` / `brew install glsla
 - No GLSL reserved words as names (`active`, `input`, `output`, `sample`, `filter`, `common`…).
 - Audio as plain 0–1 float inputs (link in Magic) rather than `audioFFT`.
 - Always output alpha 1.0 for generators.
+
+## License
+[CC BY 4.0](LICENSE). Use it, remix it, perform with it, free of charge. Just credit **klub_trippy** with a link back to this repo, and keep the `CREDIT` line in the `.fs` files.

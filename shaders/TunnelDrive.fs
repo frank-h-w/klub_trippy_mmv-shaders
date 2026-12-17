@@ -2,7 +2,7 @@
   "ISFVSN": "2",
   "VSN": "1.0",
   "DESCRIPTION": "Neon polar tunnel. 'kick' punches the rings outward; drive 'phase' with an accumulator for audio-driven speed without jumps.",
-  "CREDIT": "Generated with Claude for Magic Music Visuals",
+  "CREDIT": "klub_trippy, github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
   "CATEGORIES": ["Generator", "Audio Reactive"],
   "INPUTS": [
     { "NAME": "speed",    "LABEL": "Speed",         "TYPE": "float", "DEFAULT": 0.6, "MIN": -3.0, "MAX": 3.0 },

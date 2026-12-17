@@ -2,7 +2,7 @@
   "ISFVSN": "2",
   "VSN": "1.0",
   "DESCRIPTION": "Feedback trails filter: each frame zooms/rotates the previous output and blends the input on top. Put after any generator or video. 'push' (0-1) is meant for an audio link.",
-  "CREDIT": "Generated with Claude for Magic Music Visuals",
+  "CREDIT": "klub_trippy, github.com/frank-h-w/klub_trippy_mmv-shaders (CC BY 4.0)",
   "CATEGORIES": ["Filter", "Feedback", "Audio Reactive"],
   "INPUTS": [
     { "NAME": "inputImage", "TYPE": "image" },
