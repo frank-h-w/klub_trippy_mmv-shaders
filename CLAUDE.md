@@ -23,3 +23,6 @@ Goal: ISF shaders for Magic Music Visuals (MMV). Two tracks:
 - Feedback/trails: one persistent buffer, possibly at reduced res.
 - Blend multiple layers inside one shader instead of stacked Mix modules.
 - Non-shader lag (video decode, 3D models, huge images): recommend Hap codec, pre-render, downscale media.
+
+## Magic knowledge base
+Before helping build scenes, read `docs/magic/README.md` (index + status legend) and the relevant topic file. Keep notes in our own words, never paste the official guide. Mark claims ✅/⚠️/❓.
